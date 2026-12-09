@@ -1,0 +1,13 @@
+---
+import type { Publication } from '../types/content';
+interface Props { items: Publication[] }
+const { items } = Astro.props;
+---
+<ol class="paper-list">
+  {items.map((paper) => <li class="paper">
+    <h3>{paper.title}</h3>
+    {paper.authors && <p class="authors">{paper.authors.join(', ')}</p>}
+    <div class="paper-meta"><span class:list={['status', paper.group === 'working' ? 'working' : paper.status.startsWith('Major') ? 'revision' : 'review']}>{paper.status}</span>{paper.venue && <em>{paper.venue}</em>}{paper.year && <span>{paper.year}</span>}</div>
+    {paper.links.length > 0 && <div class="paper-links">{paper.links.map((link) => <a href={link.url} target="_blank" rel="noopener noreferrer" aria-label={`${paper.title} on ${link.type}`}>{link.type} <span aria-hidden="true">↗</span></a>)}</div>}
+  </li>)}
+</ol>

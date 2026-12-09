@@ -1,0 +1,8 @@
+[
+{"title":"Large-Scale Optimization Model Auto-Formulation: Harnessing LLM Flexibility via Structured Workflow","status":"Major Revision at Operations Research","links":[{"type":"SSRN","url":"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5329027"}],"featured":true,"group":"review"},
+{"title":"When Returns Become Inventory: Pricing and Replenishment with Open-Box Resale","status":"Under Review at Operations Research","links":[],"featured":true,"group":"review"},
+{"title":"A Column-Generation-Based Framework for Dynamic Network Optimization with Service Customization","status":"Working Paper","links":[{"type":"SSRN","url":"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5391463"}],"featured":false,"group":"working"},
+{"title":"OR-Bench: A Community-Sourced Benchmark for Automated Optimization Modeling","status":"Working Paper","links":[],"featured":false,"group":"working"},
+{"title":"Redesigning Conversational Digital Triage through LLMs and Assortment Optimization","status":"Working Paper","links":[],"featured":false,"group":"working"},
+{"title":"Min-Sum Scheduling with Service-Age-Dependent Resource Profiles: Applications to LLM Inference","status":"Working Paper","links":[],"featured":false,"group":"working"}
+]
