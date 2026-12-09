@@ -26,7 +26,7 @@ The current portrait is a neutral inline SVG placeholder. To use a real photo, a
 
 ## Deploy to Vercel
 
-Import the GitHub repository into Vercel with the Astro preset. Use `npm install`, `npm run build`, and `dist` for install, build, and output settings. Set the production URL as `site` in `astro.config.mjs` to generate a sitemap and canonical URL, then redeploy. Future pushes to the connected branch publish updates.
+Import the GitHub repository into Vercel with the Astro preset. Use `npm install`, `npm run build`, and `dist` for install, build, and output settings. Vercel provides `VERCEL_URL` during its build for the sitemap and canonical URL. For a custom domain, set `SITE_URL` to the final `https://` origin and redeploy. Future pushes to the connected branch publish updates.
 
 ## Custom domain
 
