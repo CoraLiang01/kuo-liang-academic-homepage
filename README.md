@@ -22,7 +22,7 @@ Edit `src/data/profile.json` to change the biography, interests, or personal lin
 
 To add a paper, add an object to `src/data/publications.json` with `title`, `status`, `links`, `featured`, and `group` (`review` or `working`). Optional fields include `authors`, `venue`, `year`, and `abstract`. Change `status` in that same file when a manuscript changes stage. Each link needs a `type` (`SSRN`, `PDF`, `Code`, or `Project`) and a real `url`. The page updates automatically on rebuild.
 
-The current portrait is a neutral inline SVG placeholder. To use a real photo, add `public/images/profile.jpg` and replace the `.portrait` SVG in `src/pages/index.astro` with `<img src="/images/profile.jpg" alt="Portrait of Kuo Liang" />`. Add a real CV at `public/files/cv.pdf`, then set `"cv": "/files/cv.pdf"` in `src/data/profile.json`. Until then the site displays “CV forthcoming.”
+The current `public/images/profile.jpg` is a neutral illustrated placeholder. Replace that file with a real photograph of the same name to update the portrait; no page code change is needed. Alternatively, set the optional `photo` field in `src/data/profile.json` to another image path. Add a real CV at `public/files/cv.pdf`, then set `"cv": "/files/cv.pdf"` in `src/data/profile.json`. Until then the site displays “CV forthcoming.”
 
 ## Deploy to Vercel
 
