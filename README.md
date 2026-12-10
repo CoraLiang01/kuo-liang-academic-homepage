@@ -26,7 +26,7 @@ The current `public/images/profile.jpg` is a neutral illustrated placeholder. Re
 
 ## Deploy to Vercel
 
-Import the GitHub repository into Vercel with the Astro preset. Use `npm install`, `npm run build`, and `dist` for install, build, and output settings. Vercel provides `VERCEL_URL` during its build for the sitemap and canonical URL. For a custom domain, set `SITE_URL` to the final `https://` origin and redeploy. Future pushes to the connected branch publish updates.
+Import the GitHub repository into Vercel with the Astro preset. Use `npm install`, `npm run build`, and `dist` for install, build, and output settings. The stable Vercel domain is configured as `site` in `astro.config.mjs` for the sitemap and canonical URL. For a custom domain, change that value to the final `https://` origin and redeploy. Future pushes to the connected branch publish updates.
 
 ## Custom domain
 
